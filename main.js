@@ -1,8 +1,6 @@
 function hapFaqenKryesore() {
-  // hide the login
   document.getElementById("loginPage").style.display = "none";
 
-  // left navbar
   const nav = document.createElement("nav");
   nav.style.width = "150px";
   nav.style.height = "100vh";
@@ -19,7 +17,6 @@ function hapFaqenKryesore() {
 
   nav.append(menu);
 
-  // title
   const titulli = document.createElement("h1");
   titulli.textContent = "The Talk";
   titulli.style.marginLeft = "20px";
