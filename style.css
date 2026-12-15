@@ -354,16 +354,22 @@ body {
 .faqja.me-slider {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
   gap: 28px;
-  min-height: 100vh;
+}
+
+.slider-mbajtesi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 720px;
 }
 
 .slider {
   position: relative;
   width: 100%;
-  max-width: 720px;
   aspect-ratio: 16 / 9;
   border-radius: 16px;
   overflow: hidden;
@@ -380,26 +386,69 @@ body {
 .slider-btn {
   position: absolute;
   top: 50%;
-  transform: translateY(-50%);
   width: 44px;
   height: 44px;
-  font-size: 28px;
-  line-height: 1;
-  color: #000000;
-  background: var(--arctic);
+  padding: 0;
+  background: none;
   border: none;
-  border-radius: 50%;
   cursor: pointer;
+  opacity: 0.75;
+  transform: translateY(-50%);
+  transition: opacity 0.2s;
 }
 
-.slider-btn:hover {
-  background: var(--arctic-dark);
+.slider-btn::before {
+  content: "";
+  display: block;
+  width: 14px;
+  height: 14px;
+  margin: auto;
+  border-top: 3px solid #ffffff;
+  border-right: 3px solid #ffffff;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6));
 }
 
 .slider-btn.majtas {
-  left: 14px;
+  left: 10px;
+}
+
+.slider-btn.majtas::before {
+  transform: translateX(3px) rotate(-135deg);
 }
 
 .slider-btn.djathtas {
-  right: 14px;
+  right: 10px;
+}
+
+.slider-btn.djathtas::before {
+  transform: translateX(-3px) rotate(45deg);
+}
+
+.slider-btn:hover {
+  opacity: 1;
+}
+
+.slider-pikat {
+  display: flex;
+  gap: 10px;
+}
+
+.pika {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  background: #3a4247;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.pika:hover {
+  background: #6b757b;
+}
+
+.pika.aktive {
+  background: var(--arctic);
+  transform: scale(1.2);
 }

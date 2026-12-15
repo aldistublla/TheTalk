@@ -2,6 +2,9 @@ function krijoSlider() {
   const fotot = ["images/slide1.jpg", "images/slide2.jpg", "images/slide3.jpg"];
   let indeksi = 0;
 
+  const mbajtesi = document.createElement("div");
+  mbajtesi.className = "slider-mbajtesi";
+
   const slider = document.createElement("div");
   slider.className = "slider";
 
@@ -11,14 +14,32 @@ function krijoSlider() {
 
   const majtas = document.createElement("button");
   majtas.className = "slider-btn majtas";
-  majtas.textContent = "‹";
+  majtas.setAttribute("aria-label", "Previous");
 
   const djathtas = document.createElement("button");
   djathtas.className = "slider-btn djathtas";
-  djathtas.textContent = "›";
+  djathtas.setAttribute("aria-label", "Next");
+
+  const pikat = document.createElement("div");
+  pikat.className = "slider-pikat";
+
+  for (let i = 0; i < fotot.length; i++) {
+    const pika = document.createElement("button");
+    pika.className = "pika";
+    pika.setAttribute("aria-label", "Foto " + (i + 1));
+    pika.addEventListener("click", function () {
+      indeksi = i;
+      trego();
+    });
+    pikat.append(pika);
+  }
 
   function trego() {
     foto.src = fotot[indeksi];
+    const teGjithaPikat = pikat.querySelectorAll(".pika");
+    teGjithaPikat.forEach(function (pika, i) {
+      pika.classList.toggle("aktive", i === indeksi);
+    });
   }
 
   majtas.addEventListener("click", function () {
@@ -38,5 +59,7 @@ function krijoSlider() {
   });
 
   slider.append(foto, majtas, djathtas);
-  return slider;
+  mbajtesi.append(slider, pikat);
+  trego();
+  return mbajtesi;
 }
