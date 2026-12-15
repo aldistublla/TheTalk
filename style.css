@@ -482,3 +482,106 @@ body {
   color: var(--arctic);
   text-shadow: 0 0 18px rgba(95, 198, 236, 0.35);
 }
+
+.seksion-episodesh {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.koka-seksionit {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--white);
+}
+
+.up-next {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.karta {
+  display: flex;
+  align-items: flex-end;
+  height: 300px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-color: #111111;
+}
+
+.karta-teksti {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.9) 35%);
+}
+
+.karta-teksti h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.karta-teksti p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #b8c0c5;
+}
+
+.karta-koha {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #000000;
+  background: var(--arctic);
+  border-radius: 999px;
+}
+
+.latest {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 28px;
+}
+
+.episodi {
+  display: flex;
+  gap: 14px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.episodi-foto {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  font-size: 26px;
+  color: #000000;
+  border-radius: 12px;
+}
+
+.episodi-data {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--arctic);
+}
+
+.episodi h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.episodi-pershkrimi {
+  margin: 0;
+  font-size: 13px;
+  color: #b8c0c5;
+}

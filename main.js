@@ -77,5 +77,5 @@ function hapHome() {
   seksioni.className = "seksioni-butonit";
   seksioni.append(emri, butoni);
 
-  faqja.append(titulli, krijoSlider(), seksioni);
+  faqja.append(titulli, krijoSlider(), seksioni, krijoUpNext(), krijoLatestEpisodes());
 }
