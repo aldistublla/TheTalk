@@ -64,5 +64,18 @@ function hapHome() {
 
   const titulli = document.createElement("h1");
   titulli.textContent = "The Talk";
-  faqja.append(titulli, krijoSlider());
+  const butoni = document.createElement("button");
+  butoni.className = "butoni-se-shpejti";
+  butoni.textContent = "coming soon...";
+  butoni.disabled = true;
+
+  const emri = document.createElement("p");
+  emri.className = "emri-butonit";
+  emri.textContent = "Hear me out?!";
+
+  const seksioni = document.createElement("div");
+  seksioni.className = "seksioni-butonit";
+  seksioni.append(emri, butoni);
+
+  faqja.append(titulli, krijoSlider(), seksioni);
 }

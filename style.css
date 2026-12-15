@@ -364,13 +364,13 @@ body {
   align-items: center;
   gap: 16px;
   width: 100%;
-  max-width: 720px;
+  max-width: 700px;
 }
 
 .slider {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 21 / 9;
   border-radius: 16px;
   overflow: hidden;
   background: #111111;
@@ -434,8 +434,8 @@ body {
 }
 
 .pika {
-  width: 10px;
-  height: 10px;
+  width: 6px;
+  height: 6px;
   padding: 0;
   background: #3a4247;
   border: none;
@@ -451,4 +451,34 @@ body {
 .pika.aktive {
   background: var(--arctic);
   transform: scale(1.2);
+}
+
+.seksioni-butonit {
+  margin-top: -14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.butoni-se-shpejti {
+  padding: 12px 28px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--arctic);
+  background: none;
+  border: 1px solid var(--arctic);
+  border-radius: 999px;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.emri-butonit {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--arctic);
+  text-shadow: 0 0 18px rgba(95, 198, 236, 0.35);
 }
