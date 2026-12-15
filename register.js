@@ -1,11 +1,11 @@
 document.getElementById("toRegister").addEventListener("click", function () {
   document.getElementById("loginPage").style.display = "none";
-  document.getElementById("registerPage").style.display = "block";
+  document.getElementById("registerPage").style.display = "flex";
 });
 
 document.getElementById("toLogin").addEventListener("click", function () {
   document.getElementById("registerPage").style.display = "none";
-  document.getElementById("loginPage").style.display = "block";
+  document.getElementById("loginPage").style.display = "flex";
 });
 
 document

@@ -4,58 +4,140 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>The Talk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div id="loginPage">
-    <h2>The Talk</h2>
+    <div id="loginPage" class="auth-page">
+      <div class="auth-card">
+        <p class="brand">The Talk</p>
+        <h1>Welcome back.</h1>
+        <p class="intro">
+          The Talk brings together podcasts, music, sports, news and radio.
+          Log in to keep listening.
+        </p>
 
-    <form id="loginForm">
-      <input
-        type="text"
-        id="username"
-        placeholder="Username"
-        required
-      /><br /><br />
-      <input
-        type="password"
-        id="password"
-        placeholder="Password"
-        required
-      /><br /><br />
-      <button type="submit">Log in</button>
-    </form>
+        <div class="social">
+          <button type="button" class="social-btn">
+            <i class="fa-brands fa-google"></i>
+            <span>Continue with Google</span>
+          </button>
+          <button type="button" class="social-btn">
+            <i class="fa-brands fa-facebook"></i>
+            <span>Continue with Facebook</span>
+          </button>
+          <button type="button" class="social-btn">
+            <i class="fa-brands fa-apple"></i>
+            <span>Continue with Apple</span>
+          </button>
+        </div>
 
-    <p id="message"></p>
-    <p>No account? <a href="#" id="toRegister">Register</a></p>
+        <div class="divider"><span>or continue with username</span></div>
+
+        <form id="loginForm" class="auth-form">
+          <div class="field">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Username" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Password"
+              required
+            />
+          </div>
+          <label class="remember">
+            <input type="checkbox" checked />
+            <span>Remember me</span>
+          </label>
+          <button type="submit" class="main-btn">Log in</button>
+        </form>
+
+        <p id="message" class="auth-message"></p>
+
+        <div class="auth-switch">
+          <p>Don't have an account?</p>
+          <a href="#" id="toRegister">Sign up</a>
+        </div>
+      </div>
     </div>
 
-    <div id="registerPage" style="display: none">
-    <h2>Register</h2>
+    <div id="registerPage" class="auth-page" style="display: none">
+      <div class="auth-card">
+        <p class="brand">The Talk</p>
+        <h1>Join The Talk.</h1>
+        <p class="intro">
+          Create a free account and hear the podcasts and shows that matter
+          most to you.
+        </p>
 
-    <form id="registerForm">
-      <input
-        type="text"
-        id="regUsername"
-        placeholder="Username"
-        required
-      /><br /><br />
-      <input
-        type="password"
-        id="regPassword"
-        placeholder="Password"
-        required
-      /><br /><br />
-      <input
-        type="password"
-        id="regPassword2"
-        placeholder="Repeat password"
-        required
-      /><br /><br />
-      <button type="submit">Register</button>
-    </form>
+        <div class="social">
+          <button type="button" class="social-btn">
+            <i class="fa-brands fa-google"></i>
+            <span>Sign up with Google</span>
+          </button>
+          <button type="button" class="social-btn">
+            <i class="fa-brands fa-facebook"></i>
+            <span>Sign up with Facebook</span>
+          </button>
+          <button type="button" class="social-btn">
+            <i class="fa-brands fa-apple"></i>
+            <span>Sign up with Apple</span>
+          </button>
+        </div>
 
-    <p id="regMessage"></p>
-    <p>Already have an account? <a href="#" id="toLogin">Log in</a></p>
+        <div class="divider"><span>or sign up with username</span></div>
+
+        <form id="registerForm" class="auth-form">
+          <div class="field">
+            <label for="regUsername">Username</label>
+            <input
+              type="text"
+              id="regUsername"
+              placeholder="Choose a username"
+              required
+            />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="regPassword">Password</label>
+              <input
+                type="password"
+                id="regPassword"
+                placeholder="Password"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="regPassword2">Repeat password</label>
+              <input
+                type="password"
+                id="regPassword2"
+                placeholder="Repeat password"
+                required
+              />
+            </div>
+          </div>
+          <button type="submit" class="main-btn">Sign up</button>
+        </form>
+
+        <p id="regMessage" class="auth-message"></p>
+
+        <div class="auth-switch">
+          <p>Already have an account?</p>
+          <a href="#" id="toLogin">Log in</a>
+        </div>
+      </div>
     </div>
 
     <script src="main.js"></script>
