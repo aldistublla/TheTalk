@@ -8,7 +8,7 @@ document
     const message = document.getElementById("message");
 
     if (username === "admin" && password === "1234") {
-      message.textContent = "Incorrect Login";
+      hapFaqenKryesore();
     } else {
       message.textContent = "Wrong username or password";
     }
