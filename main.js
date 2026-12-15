@@ -60,7 +60,9 @@ function hapHome() {
   const faqja = document.getElementById("faqja");
   faqja.textContent = "";
 
+  faqja.className = "faqja me-slider";
+
   const titulli = document.createElement("h1");
   titulli.textContent = "The Talk";
-  faqja.append(titulli);
+  faqja.append(titulli, krijoSlider());
 }
