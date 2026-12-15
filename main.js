@@ -2,9 +2,11 @@ function hapFaqenKryesore() {
   document.getElementById("loginPage").style.display = "none";
 
   const nav = document.createElement("nav");
-  nav.style.width = "150px";
-  nav.style.height = "100vh";
-  nav.style.borderRight = "1px solid black";
+  nav.className = "navbar";
+
+  const brand = document.createElement("p");
+  brand.className = "navbar-brand";
+  brand.textContent = "The Talk";
 
   const menu = document.createElement("ul");
   const faqet = ["Home", "Music", "Sports", "News", "Podcasts", "Radio"];
@@ -12,9 +14,18 @@ function hapFaqenKryesore() {
   for (let i = 0; i < faqet.length; i++) {
     const li = document.createElement("li");
     li.textContent = faqet[i];
-    li.style.cursor = "pointer";
+
+    if (i === 0) {
+      li.classList.add("aktive");
+    }
 
     li.addEventListener("click", function () {
+      const teGjitha = document.querySelectorAll(".navbar li");
+      teGjitha.forEach(function (el) {
+        el.classList.remove("aktive");
+      });
+      li.classList.add("aktive");
+
       if (faqet[i] === "Home") {
         hapHome();
       } else if (faqet[i] === "Music") {
@@ -33,14 +44,13 @@ function hapFaqenKryesore() {
     menu.append(li);
   }
 
-  nav.append(menu);
+  nav.append(brand, menu);
 
   const faqja = document.createElement("div");
   faqja.id = "faqja";
-  faqja.style.marginLeft = "20px";
+  faqja.className = "faqja";
 
-  document.body.style.display = "flex";
-  document.body.style.margin = "0";
+  document.body.classList.add("front-page");
   document.body.append(nav, faqja);
 
   hapHome();
