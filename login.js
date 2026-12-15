@@ -7,7 +7,12 @@ document
     const password = document.getElementById("password").value;
     const message = document.getElementById("message");
 
-    if (username === "admin" && password === "1234") {
+    const users = JSON.parse(localStorage.getItem("users")) || {};
+
+    if (
+      (username === "admin" && password === "1234") ||
+      users[username] === password
+    ) {
       hapFaqenKryesore();
     } else {
       message.textContent = "Wrong username or password";
