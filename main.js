@@ -51,7 +51,22 @@ function hapFaqenKryesore() {
     menu.append(li);
   }
 
-  nav.append(brand, menu);
+  const fundi = document.createElement("div");
+  fundi.className = "navbar-fundi";
+
+  const profili = document.createElement("button");
+  profili.className = "navbar-btn";
+  profili.innerHTML = '<i class="fa-solid fa-user"></i> Profile';
+  profili.disabled = true;
+
+  const dalja = document.createElement("button");
+  dalja.className = "navbar-btn";
+  dalja.innerHTML = '<i class="fa-solid fa-right-from-bracket"></i> Log out';
+  dalja.disabled = true;
+
+  fundi.append(profili, dalja);
+
+  nav.append(brand, menu, fundi);
 
   const faqja = document.createElement("div");
   faqja.id = "faqja";
