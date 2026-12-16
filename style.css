@@ -17,6 +17,7 @@ body {
 
 .auth-page {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
@@ -390,6 +391,14 @@ body {
   background: var(--arctic);
 }
 
+.permbajtja {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+}
+
 .faqja {
   flex: 1;
   padding: 28px 40px;
@@ -642,10 +651,55 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
 }
 
 .faqja.soon h1 {
   font-size: 72px;
   text-align: center;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  padding: 20px 40px;
+  border-top: 1px solid var(--line);
+  color: var(--white);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.footer-ikonat {
+  display: flex;
+  gap: 18px;
+}
+
+.footer-ikona {
+  font-size: 18px;
+  color: var(--white);
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.auth-page .auth-card {
+  margin: auto 0;
+}
+
+.footer-ikona i {
+  color: var(--white);
+}
+
+.auth-page .footer {
+  max-width: 480px;
+  margin-top: 24px;
+  padding: 20px 0 0;
 }

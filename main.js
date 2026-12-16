@@ -72,8 +72,12 @@ function hapFaqenKryesore() {
   faqja.id = "faqja";
   faqja.className = "faqja";
 
+  const permbajtja = document.createElement("div");
+  permbajtja.className = "permbajtja";
+  permbajtja.append(faqja, krijoFooter());
+
   document.body.classList.add("front-page");
-  document.body.append(nav, faqja);
+  document.body.append(nav, permbajtja);
 
   hapHome();
 }
