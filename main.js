@@ -44,7 +44,7 @@ function hapFaqenKryesore() {
       } else if (faqet[i] === "Radio") {
         hapRadio();
       } else if (faqet[i] === "Hear me out?!") {
-        hapHearMeOut();
+        hapSoon();
       }
     });
 

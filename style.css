@@ -605,3 +605,15 @@ body {
   font-size: 13px;
   color: #b8c0c5;
 }
+
+.faqja.soon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.faqja.soon h1 {
+  font-size: 72px;
+  text-align: center;
+}
