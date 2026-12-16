@@ -703,3 +703,28 @@ body {
   margin-top: 24px;
   padding: 20px 0 0;
 }
+
+.muzika {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.muzika-karta {
+  position: relative;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.muzika-karta:hover {
+  transform: translateY(-6px);
+}
+
+.muzika-ikona {
+  position: absolute;
+  top: 28px;
+  left: 50%;
+  font-size: 90px;
+  color: #ffffff;
+  transform: translateX(-50%);
+}
