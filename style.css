@@ -338,6 +338,26 @@ body {
   background: var(--arctic);
 }
 
+.navbar li.hear-me-out {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  font-weight: 700;
+  color: var(--arctic);
+  border: 2px solid var(--arctic);
+  box-shadow: 0 0 16px rgba(95, 198, 236, 0.25);
+}
+
+.navbar li.hear-me-out:hover {
+  background: rgba(95, 198, 236, 0.12);
+}
+
+.navbar li.hear-me-out.aktive {
+  color: #000000;
+  background: var(--arctic);
+}
+
 .faqja {
   flex: 1;
   padding: 28px 40px;

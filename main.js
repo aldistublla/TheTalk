@@ -9,11 +9,16 @@ function hapFaqenKryesore() {
   brand.textContent = "The Talk";
 
   const menu = document.createElement("ul");
-  const faqet = ["Home", "Music", "Sports", "News", "Podcasts", "Radio"];
+  const faqet = ["Home", "Music", "Sports", "News", "Podcasts", "Radio", "Hear me out?!"];
 
   for (let i = 0; i < faqet.length; i++) {
     const li = document.createElement("li");
     li.textContent = faqet[i];
+
+    if (faqet[i] === "Hear me out?!") {
+      li.className = "hear-me-out";
+      li.innerHTML = '<i class="fa-solid fa-microphone"></i> Hear me out?!';
+    }
 
     if (i === 0) {
       li.classList.add("aktive");
@@ -38,6 +43,8 @@ function hapFaqenKryesore() {
         hapPodcasts();
       } else if (faqet[i] === "Radio") {
         hapRadio();
+      } else if (faqet[i] === "Hear me out?!") {
+        hapHearMeOut();
       }
     });
 
