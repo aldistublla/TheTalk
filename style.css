@@ -400,6 +400,7 @@ body {
 }
 
 .faqja {
+  position: relative;
   flex: 1;
   padding: 28px 40px;
 }
@@ -766,4 +767,24 @@ body {
   margin: 0 0 14px;
   font-size: 13px;
   color: #d6dde1;
+}
+
+.pa-perfunduar {
+  position: absolute;
+  bottom: 20px;
+  left: 40px;
+  margin: 0;
+  font-size: 14px;
+  font-style: italic;
+  color: #6b757b;
+}
+
+.navbar-btn.dalja {
+  opacity: 1;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.navbar-btn.dalja:hover {
+  background: rgba(255, 255, 255, 0.06);
 }

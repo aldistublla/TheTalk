@@ -5,5 +5,9 @@ function hapNews() {
 
   const titulli = document.createElement("h1");
   titulli.textContent = "News";
-  faqja.append(titulli);
+  const shenimi = document.createElement("p");
+  shenimi.className = "pa-perfunduar";
+  shenimi.textContent = "unfinished..";
+
+  faqja.append(titulli, shenimi);
 }

@@ -60,9 +60,19 @@ function hapFaqenKryesore() {
   profili.disabled = true;
 
   const dalja = document.createElement("button");
-  dalja.className = "navbar-btn";
+  dalja.className = "navbar-btn dalja";
   dalja.innerHTML = '<i class="fa-solid fa-right-from-bracket"></i> Log out';
-  dalja.disabled = true;
+
+  dalja.addEventListener("click", function () {
+    nav.remove();
+    permbajtja.remove();
+    document.body.classList.remove("front-page");
+
+    document.getElementById("username").value = "";
+    document.getElementById("password").value = "";
+    document.getElementById("message").textContent = "";
+    document.getElementById("loginPage").style.display = "flex";
+  });
 
   fundi.append(profili, dalja);
 

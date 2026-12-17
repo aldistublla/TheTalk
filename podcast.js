@@ -6,5 +6,9 @@ function hapPodcasts() {
 
   const titulli = document.createElement("h1");
   titulli.textContent = "Podcasts";
-  faqja.append(titulli, krijoSlider());
+  const shenimi = document.createElement("p");
+  shenimi.className = "pa-perfunduar";
+  shenimi.textContent = "unfinished..";
+
+  faqja.append(titulli, krijoSlider(), shenimi);
 }
