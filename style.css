@@ -779,12 +779,35 @@ body {
   color: #6b757b;
 }
 
-.navbar-btn.dalja {
+.navbar-btn.dalja,
+.navbar-btn.profili {
   opacity: 1;
   cursor: pointer;
   transition: background 0.2s;
 }
 
-.navbar-btn.dalja:hover {
+.navbar-btn.dalja:hover,
+.navbar-btn.profili:hover {
   background: rgba(255, 255, 255, 0.06);
+}
+
+.profili-faqja {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding-top: 80px;
+}
+
+.profili-foto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 140px;
+  font-size: 64px;
+  color: #6b757b;
+  background: #111111;
+  border: 2px solid var(--line);
+  border-radius: 50%;
 }

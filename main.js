@@ -1,4 +1,4 @@
-function hapFaqenKryesore() {
+function hapFaqenKryesore(perdoruesi) {
   document.getElementById("loginPage").style.display = "none";
 
   const nav = document.createElement("nav");
@@ -55,9 +55,16 @@ function hapFaqenKryesore() {
   fundi.className = "navbar-fundi";
 
   const profili = document.createElement("button");
-  profili.className = "navbar-btn";
+  profili.className = "navbar-btn profili";
   profili.innerHTML = '<i class="fa-solid fa-user"></i> Profile';
-  profili.disabled = true;
+
+  profili.addEventListener("click", function () {
+    const teGjitha = document.querySelectorAll(".navbar li");
+    teGjitha.forEach(function (el) {
+      el.classList.remove("aktive");
+    });
+    hapProfili(perdoruesi);
+  });
 
   const dalja = document.createElement("button");
   dalja.className = "navbar-btn dalja";

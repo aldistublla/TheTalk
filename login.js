@@ -13,7 +13,7 @@ document
       (username === "admin" && password === "1234") ||
       users[username] === password
     ) {
-      hapFaqenKryesore();
+      hapFaqenKryesore(username);
     } else {
       message.textContent = "Wrong username or password";
     }

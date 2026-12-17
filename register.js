@@ -28,6 +28,6 @@ document
       users[username] = password;
       localStorage.setItem("users", JSON.stringify(users));
       document.getElementById("registerPage").style.display = "none";
-      hapFaqenKryesore();
+      hapFaqenKryesore(username);
     }
   });
